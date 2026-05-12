@@ -12,7 +12,7 @@ A standalone Wormhole Connect implementation with automatic NTT deployment confi
 ## 🚀 Quick Start
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
